@@ -1,0 +1,22 @@
+local AL = _G.AtlasLootJournal.GetLocales("esMX")
+
+if not AL then return end
+
+AL["|cff33ff99Rank:|r %s"] = "|cff33ff99Rango:|r %s"
+AL["Alterac Valley"] = "Valle de Alterac"
+AL["Arathi Basin"] = "Cuenca de Arathi"
+AL["Battlegrounds"] = "Campos de batalla"
+AL["Class Sets"] = "Conjuntos de Clase"
+AL["Darkspear Islands"] = "Islas Lanza Negra"
+AL["General"] = "General"
+AL["Gladiator Mount"] = "Montura del gladiador"
+AL["Honor"] = "Honor"
+AL["Insignia"] = "Insignia"
+AL["Non Set '%s'"] = "No Conjunto '%s'"
+AL["One-Handed"] = "Una mano"
+AL["Open World"] = "Mundo"
+AL["PvP Ranks"] = "Rangos de JcJ"
+AL["Ranged"] = "A distancia"
+AL["Season %s"] = "Temporada %s"
+AL["Two-Handed"] = "Dos manos"
+AL["Warsong Gulch"] = "Garganta Grito de Guerra"

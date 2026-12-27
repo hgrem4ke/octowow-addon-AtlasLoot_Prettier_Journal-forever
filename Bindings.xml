@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="ATLASLOOTJOURNAL_TOGGLE" header="ATLASLOOTJOURNAL" category="ADDONS">
+		AtlasLootJournal.SlashCommands:Run("")
+	</Binding>
+</Bindings>

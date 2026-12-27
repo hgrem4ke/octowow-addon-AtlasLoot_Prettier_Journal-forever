@@ -1,0 +1,187 @@
+## Interface: 16001, 16000, 11506, 11505, 11504, 11503, 11404, 30403, 40400
+## Title: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-enUS: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-deDE: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-frFR: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-esES: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-esMX: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-ruRU: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-ptBR: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-itIT: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-koKR: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-zhCN: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Title-zhTW: |cffffd100AtlasLoot|r |cff00ccffPrettier Journal|r |cff2fd6c3OctoWoW|r |cff888888[by bitekenny]|r
+## Notes: Complete All-in-One Standalone Loot, Quest, Map & Wishlist Database for OctoWoW (No external AtlasLoot required)
+## Notes-enUS: Complete All-in-One Standalone Loot, Quest, Map & Wishlist Database for OctoWoW (No external AtlasLoot required)
+## Notes-deDE: Komplette All-in-One Standalone Beute-, Quest-, Karten- & Wunschlisten-Datenbank für OctoWoW (Kein fremdes AtlasLoot erforderlich)
+## Notes-frFR: Base de données autonome tout-en-un de butin, quêtes, cartes et liste de souhaits pour OctoWoW
+## Notes-esES: Base de datos independiente todo en uno de botín, misiones, mapas y lista de deseos para OctoWoW
+## Notes-esMX: Base de datos independiente todo en uno de botín, misiones, mapas y lista de deseos para OctoWoW
+## Notes-ruRU: Полная автономная база данных добычи, заданий, карт и списка желаемого для OctoWoW
+## Notes-ptBR: Banco de dados autônomo completo de saques, missões, mapas e lista de desejos para OctoWoW
+## Notes-itIT: Database autonomo completo di bottino, missioni, mappe e lista dei desideri per OctoWoW
+## Notes-koKR: OctoWoW용 올인원 독립형 전리품, 퀘스트, 지도 및 위시리스트 데이터베이스
+## Notes-zhCN: OctoWoW 一体化独立掉落、任务、地图与愿望清单数据库
+## Notes-zhTW: OctoWoW 一體化獨立掉落、任務、地圖與願望清單資料庫
+## Category-enUS: Loot
+## Category-deDE: Beute
+## Category-frFR: Butin
+## Category-esES: Botín
+## Category-esMX: Botín
+## Category-ruRU: Добыча
+## Category-ptBR: Saque
+## Category-itIT: Bottino
+## Category-koKR: 전리품
+## Category-zhCN: 战利品
+## Category-zhTW: 戰利品
+## Author: bitekenny
+## Version: 1.1.12-octowow.1
+## IconTexture: Interface\AddOns\AtlasLoot_Prettier_Journal\Media\MinimapIcon
+## AddonCompartmentFunc: AtlasLootPrettierStandalone_OnCompartmentClick
+## AddonCompartmentFuncOnEnter: AtlasLootPrettierStandalone_OnCompartmentEnter
+## AddonCompartmentFuncOnLeave: AtlasLootPrettierStandalone_OnCompartmentLeave
+## DefaultState: Enabled
+## LoadOnDemand: 0
+## SavedVariables: AtlasLoot_Prettier_StandaloneDB, AtlasLootJournalDB
+## OptionalDeps: Ace3, LibSharedMedia-3.0, AceGUI-3.0-SharedMediaWidgets, LibDBIcon-1.0, LibDataBroker-1.1
+
+embeds.xml
+
+Init.lua
+Constants.lua
+db.lua
+
+Locales\Locales.xml
+Modules\DungeonsAndRaids\Locales\Locales.xml
+Modules\Crafting\Locales\Locales.xml
+Modules\Factions\Locales\Locales.xml
+Modules\PvP\Locales\Locales.xml
+Modules\Collections\Locales\Locales.xml
+Modules\Options\Locales\constants.cn.lua
+Modules\Options\Locales\constants.de.lua
+Modules\Options\Locales\constants.es.lua
+Modules\Options\Locales\constants.fr.lua
+Modules\Options\Locales\constants.it.lua
+Modules\Options\Locales\constants.kr.lua
+Modules\Options\Locales\constants.mx.lua
+Modules\Options\Locales\constants.pt.lua
+Modules\Options\Locales\constants.ru.lua
+Modules\Options\Locales\constants.tw.lua
+Octo\Locales.lua
+
+AtlasLoot.xml
+AtlasLoot.lua
+Loader.lua
+
+Core\SlashCommands.lua
+Core\ClickHandler.lua
+Core\Tooltip.lua
+Core\ItemInfo.lua
+Core\TooltipScan.lua
+Core\ItemQuery.lua
+Core\ItemString.lua
+Core\TargetScan.lua
+
+MiniMapButton.lua
+
+Data\Token.lua
+Data\Profession.lua
+Data\Recipe.lua
+Data\Companion.lua
+Data\ContentPhase.lua
+Data\Droprate.lua
+Data\AutoSelect.lua
+Data\Requirements.lua
+Data\ClassFilter.lua
+Data\ItemSet.lua
+Data\VendorPrice.lua
+
+# OctoWoW : objets, sorts et recettes propres au serveur (https://octowow.st/db/)
+Octo\Core.lua
+Octo\Items.lua
+Octo\Sources.lua
+
+ItemDB\ItemDB.lua
+ItemDB\SoundData.lua
+
+Button\Button.lua
+Button\Item_type.lua
+Button\Link_type.lua
+Button\Profession_type.lua
+Button\Dummy_type.lua
+Button\Faction_type.lua
+Button\Set_type.lua
+Button\Extra_Price_type.lua
+
+GUI\GUI.xml
+GUI\GUI.lua
+GUI\Template_CheckBox.lua
+GUI\Template_Button.lua
+GUI\Template_Select.lua
+GUI\Template_DropDown.lua
+GUI\Template_TextWithBg.lua
+GUI\Template_Model.lua
+GUI\ItemFrame.lua
+GUI\ModelFrame.lua
+GUI\SoundFrame.lua
+
+Addons\Addons.lua
+Addons\Sources.lua
+Addons\Favourites.lua
+Addons\Favourites_GUI.lua
+
+# Bundled Loot & Data Modules (All-in-One Standalone)
+Modules\DungeonsAndRaids\data.lua
+Modules\DungeonsAndRaids\droprate.lua
+Modules\Crafting\private.lua
+Modules\Crafting\data.lua
+Modules\Factions\data.lua
+Modules\PvP\private.lua
+Modules\PvP\data.lua
+Modules\Collections\private.lua
+Modules\Collections\data.lua
+Modules\CommerceAuthority\data.lua
+Modules\Data\source.lua
+Modules\Options\Core.lua
+Modules\Options\Main.lua
+Modules\Options\Windows.lua
+Modules\Options\MiniMapButton.lua
+Modules\Options\Addons.lua
+
+# Prettier Modern UI, Maps, Quests & Wishlist
+Media\Media.lua
+Core\Constants.lua
+Core\Locales.lua
+Core\QuestData_Locales.lua
+Core\QuestData_Titles.lua
+Core\QuestData.lua
+Octo\Quests.lua
+Core\Utils.lua
+Core\Wishlist.lua
+Skin\Skin_MainFrame.lua
+Skin\Skin_DropDowns.lua
+Skin\Skin_Lists.lua
+Skin\Skin_ItemButtons.lua
+Skin\Skin_MapFrame.lua
+Skin\Skin_QuestFrame.lua
+Core\ZoneLoreData.lua
+Octo\Lore.lua
+Skin\Skin_LevelZones.lua
+Core\ResourceData.lua
+Skin\Skin_Resources.lua
+Core\TrainerData.lua
+Core\SpecializationData.lua
+Skin\Skin_Trainers.lua
+Core\VendorData.lua
+Skin\Skin_Vendors.lua
+Skin\Skin_GearSearch.lua
+Skin\Skin_QuestBrowser.lua
+Skin\Skin_HomePage.lua
+Skin\Skin_DungeonTracker.lua
+Skin\Skin_WorldMapDungeon.lua
+Skin\Skin_Controls.lua
+Skin\Skin_BiS.lua
+Skin\Skin_InfoDialog.lua
+Core\ChangelogData.lua
+Skin\Skin_ChangelogDialog.lua
+Core\Init.lua
